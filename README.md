@@ -48,7 +48,7 @@ By default, `-SQLServerInstance` is the local WID named pipe `\\.\pipe\MICROSOFT
 The update source is fixed in the updater itself:
 
 ```powershell
-$owner = 'avmaksimov'
+$owner = 'Maxima-Pridex'
 $repository = 'Update-WSUSComputerOperatingSystems'
 $branch = 'main'
 ```
@@ -95,7 +95,7 @@ The following **single multi-line PowerShell command** downloads the **updater o
 ```powershell
 & {
     $f = Join-Path $env:TEMP ("WSUS-Update-$([guid]::NewGuid().ToString('N')).ps1")
-    $url = 'https://raw.githubusercontent.com/avmaksimov/Update-WSUSComputerOperatingSystems/main/Update.ps1'
+    $url = 'https://raw.githubusercontent.com/Maxima-Pridex/Update-WSUSComputerOperatingSystems/main/Update.ps1'
     try {
         Invoke-WebRequest -UseBasicParsing $url -OutFile $f -ErrorAction Stop
         & $f
@@ -191,3 +191,7 @@ This parses the script and evaluates **only** the built-in catalog definitions a
 - Check that the WID Service Broker notification feature remains enabled in SUSDB. The script assumes it, rather than enabling it automatically.
 - The current listener retries an SQL connection failure every 15 seconds; persistent failures are logged and not reported through Task Scheduler because the service process remains running.
 - The SQL updates are direct SUSDB changes, not a supported WSUS management API. Keep a verified backup and check operation after WSUS upgrades.
+
+Maxima Pridex is a brand of MTG. Business Solutions.
+
+Copyright (c) 2026 MTG. Business Solutions (for its own contributions only).

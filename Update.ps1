@@ -17,7 +17,7 @@
 #>
 
 $ErrorActionPreference = 'Stop'
-$owner = 'avmaksimov'
+$owner = 'Maxima-Pridex'
 $repository = 'Update-WSUSComputerOperatingSystems'
 $branch = 'main'
 $MainScriptName = 'Update-WSUSComputerOperatingSystems.ps1'

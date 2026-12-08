@@ -48,7 +48,7 @@
 Источник обновлений закреплён непосредственно в начале скрипта:
 
 ```powershell
-$owner = 'avmaksimov'
+$owner = 'Maxima-Pridex'
 $repository = 'Update-WSUSComputerOperatingSystems'
 $branch = 'main'
 ```
@@ -95,7 +95,7 @@ $branch = 'main'
 ```powershell
 & {
     $f = Join-Path $env:TEMP ("WSUS-Update-$([guid]::NewGuid().ToString('N')).ps1")
-    $url = 'https://raw.githubusercontent.com/avmaksimov/Update-WSUSComputerOperatingSystems/main/Update.ps1'
+    $url = 'https://raw.githubusercontent.com/Maxima-Pridex/Update-WSUSComputerOperatingSystems/main/Update.ps1'
     try {
         Invoke-WebRequest -UseBasicParsing $url -OutFile $f -ErrorAction Stop
         & $f
@@ -191,3 +191,7 @@ Get-Content 'C:\Scripts\Update-WSUSComputerOperatingSystems\Update-WSUSComputerO
 - Проверьте, что SQL-уведомления Service Broker в базе `SUSDB` остаются включёнными. Скрипт рассчитывает на это и самостоятельно их не включает.
 - При ошибке подключения к SQL обработчик повторяет попытку через 15 секунд; постоянные ошибки отражаются в журнале, но не вызывают ошибку задания в планировщике, поскольку процесс продолжает работать.
 - SQL-записи напрямую изменяют `SUSDB`, а не работают через поддерживаемый API WSUS. Храните проверенную резервную копию и проверяйте работу после обновлений WSUS.
+
+«Максима Прайдекс» - бренд ООО «МТГ. Бизнес-решения».
+
+Copyright (c) 2026 MTG. Business Solutions (только собственные доработки компании).
